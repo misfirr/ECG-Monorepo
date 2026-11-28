@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -203,7 +209,10 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.2
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -230,7 +239,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -511,13 +525,94 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "CONTROL/CLOCK",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(94, 215, 55)",
+        "tuning_profile": "",
+        "wire_width": 5
+      },
+      {
+        "bus_width": 14,
+        "line_style": 0,
+        "name": "POWER&GROUND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(146, 65, 177)",
+        "tuning_profile": "",
+        "wire_width": 7
+      },
+      {
+        "clearance": 0.2,
+        "line_style": 2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "SPI",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(114, 129, 196)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
       "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": null,
+    "netclass_assignments": {
+      "/A_GND": [
+        "POWER&GROUND"
+      ],
+      "/A_GND(CHARGEPUMP)": [
+        "POWER&GROUND"
+      ],
+      "/A_VDD ": [
+        "POWER&GROUND"
+      ],
+      "/A_VDD (CHARGEPUMP)": [
+        "POWER&GROUND"
+      ],
+      "/CNTRL_CLOCK_OUT(INTERNAL)": [
+        "CONTROL/CLOCK"
+      ],
+      "/CNTRL_CLOCK_SEL": [
+        "CONTROL/CLOCK"
+      ],
+      "/CNTRL_POWER_DOWN (ACTIVE_LOW)": [
+        "CONTROL/CLOCK"
+      ],
+      "/CNTRL_RST (ACTIVE_LOW)": [
+        "CONTROL/CLOCK"
+      ],
+      "/CNTRL_START": [
+        "CONTROL/CLOCK"
+      ],
+      "/D_GND": [
+        "POWER&GROUND"
+      ],
+      "/D_VDD(3.3 nom)": [
+        "POWER&GROUND"
+      ],
+      "/SPI_CLOCK": [
+        "SPI"
+      ],
+      "/SPI_CS": [
+        "SPI"
+      ],
+      "/SPI_DATA_IN(MOSI)": [
+        "SPI"
+      ],
+      "/SPI_DATA_OUT(MISO)": [
+        "SPI"
+      ],
+      "/SPI_DATA_READY": [
+        "SPI"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
