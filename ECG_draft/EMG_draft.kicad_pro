@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -483,6 +486,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -529,8 +533,17 @@
       {
         "name": "CONTROL/CLOCK",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgb(94, 215, 55)",
+        "tuning_profile": "",
+        "wire_width": 5
+      },
+      {
+        "line_style": 4,
+        "name": "Leads_dif",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(173, 40, 30)",
         "tuning_profile": "",
         "wire_width": 5
       },
@@ -539,7 +552,7 @@
         "line_style": 0,
         "name": "POWER&GROUND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgb(146, 65, 177)",
         "tuning_profile": "",
         "wire_width": 7
@@ -551,7 +564,7 @@
         "microvia_drill": 0.1,
         "name": "SPI",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgb(114, 129, 196)",
         "track_width": 0.2,
         "tuning_profile": "",
@@ -562,12 +575,9 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
-      "/A_GND": [
-        "POWER&GROUND"
-      ],
-      "/A_GND(CHARGEPUMP)": [
+      "/A_VDD": [
         "POWER&GROUND"
       ],
       "/A_VDD ": [
@@ -591,11 +601,32 @@
       "/CNTRL_START": [
         "CONTROL/CLOCK"
       ],
-      "/D_GND": [
-        "POWER&GROUND"
-      ],
       "/D_VDD(3.3 nom)": [
         "POWER&GROUND"
+      ],
+      "/IN1N": [
+        "Leads_dif"
+      ],
+      "/IN1P": [
+        "Leads_dif"
+      ],
+      "/IN2N": [
+        "Leads_dif"
+      ],
+      "/IN2P": [
+        "Leads_dif"
+      ],
+      "/IN3N": [
+        "Leads_dif"
+      ],
+      "/IN3P": [
+        "Leads_dif"
+      ],
+      "/IN4N": [
+        "Leads_dif"
+      ],
+      "/IN4P": [
+        "Leads_dif"
       ],
       "/SPI_CLOCK": [
         "SPI"
@@ -611,6 +642,9 @@
       ],
       "/SPI_DATA_READY": [
         "SPI"
+      ],
+      "GND": [
+        "POWER&GROUND"
       ]
     },
     "netclass_patterns": []
@@ -621,6 +655,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -743,7 +778,7 @@
         "uuid": "bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
       }
     ],
-    "used_designators": "U1-3,J1-3",
+    "used_designators": "#PWR1-10,C1-2,COM_C2-8,DIF_C2-4,FerriteBead2-3,J1-3,L1,R1-5,R_IN1N1,R_INP_2-5,R_INΝ_2-4,U1-3",
     "variants": []
   },
   "sheets": [
