@@ -575,7 +575,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
+    "net_colors": null,
     "netclass_assignments": {
       "/A_VDD": [
         "POWER&GROUND"
@@ -728,12 +728,24 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -778,7 +790,7 @@
         "uuid": "bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
       }
     ],
-    "used_designators": "#PWR1-10,C1-2,COM_C2-8,DIF_C2-4,FerriteBead2-3,J1-3,L1,R1-5,R_IN1N1,R_INP_2-5,R_INΝ_2-4,U1-3",
+    "used_designators": "#PWR1-12,L1,C1-7,DIF_C2-4,COM_C2-8,FerriteBead2-3,J1-3,R1-5,R_IN1N1,R_INP_2-5,R_INΝ_2-4,U1-3,C3_3",
     "variants": []
   },
   "sheets": [
