@@ -4131,6 +4131,10 @@
 		(color 0 0 0 0)
 		(uuid "ff76ef74-9bb4-4787-867d-3ca77b356898")
 	)
+	(no_connect
+		(at 134.62 44.45)
+		(uuid "3d93709d-4261-4f3f-bc0d-ed2085aced43")
+	)
 	(wire
 		(pts
 			(xy 43.18 52.07) (xy 39.37 52.07)
@@ -6097,30 +6101,6 @@
 			)
 		)
 	)
-	(label "D_GND"
-		(at 269.24 144.78 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1e7b415c-1936-4baa-b160-d8b1299bee1d")
-		(property "Netclass" "POWER&GROUND"
-			(at 269.24 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-	)
 	(label "GPIO_2"
 		(at 271.78 101.6 0)
 		(effects
@@ -7080,30 +7060,6 @@
 			)
 		)
 	)
-	(label "D_GND"
-		(at 279.4 120.65 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "be478db3-0ff6-45c2-bcf9-4f1221c1cb4c")
-		(property "Netclass" "POWER&GROUND"
-			(at 279.4 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-	)
 	(label "SPI_DATA_OUT(MISO)"
 		(at 144.78 87.63 0)
 		(fields_autoplaced yes)
@@ -7359,7 +7315,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "10uf"
 			(at 297.18 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7413,6 +7369,84 @@
 			(project "EMG_draft"
 				(path "/bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 279.4 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05fad39c-4768-45b3-b812-87275219865c")
+		(property "Reference" "#PWR013"
+			(at 279.4 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 279.4 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 279.4 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 279.4 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 279.4 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a87c5d8b-6e50-4a17-85ed-cd3512f05447")
+		)
+		(instances
+			(project "EMG_draft"
+				(path "/bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7861,7 +7895,7 @@
 		(dnp no)
 		(uuid "2234568e-67ba-4bee-b030-e45950279029")
 		(property "Reference" "A_VDD1_Ferrite_2"
-			(at 286.766 31.496 0)
+			(at 285.75 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8337,7 +8371,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f34dd21-5615-4767-b855-53c8e0d23f6c")
-		(property "Reference" "R_INP_4"
+		(property "Reference" "R_INP_3"
 			(at 93.98 168.402 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8399,7 +8433,7 @@
 		(instances
 			(project "EMG_draft"
 				(path "/bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
-					(reference "R_INP_4")
+					(reference "R_INP_3")
 					(unit 1)
 				)
 			)
@@ -8753,7 +8787,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uf"
 			(at 284.48 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9217,7 +9251,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "79da90f2-168c-44e4-8001-0edc06094b06")
-		(property "Reference" "R_INP_3"
+		(property "Reference" "R_INP_4"
 			(at 92.71 144.272 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9279,7 +9313,7 @@
 		(instances
 			(project "EMG_draft"
 				(path "/bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
-					(reference "R_INP_3")
+					(reference "R_INP_4")
 					(unit 1)
 				)
 			)
@@ -9296,7 +9330,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "807f0789-92ab-4328-a9c1-b1bbf7009a86")
-		(property "Reference" "R_INΝ_3"
+		(property "Reference" "R_INN_4"
 			(at 92.964 136.144 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9358,7 +9392,7 @@
 		(instances
 			(project "EMG_draft"
 				(path "/bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
-					(reference "R_INΝ_3")
+					(reference "R_INN_4")
 					(unit 1)
 				)
 			)
@@ -9721,7 +9755,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 283.972 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -10452,7 +10486,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 270.002 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -11021,7 +11055,7 @@
 		(dnp no)
 		(uuid "e7233476-0d2b-4905-b60c-8c6ba70e4cbf")
 		(property "Reference" "A_VDD_Ferrite_3"
-			(at 287.02 37.846 0)
+			(at 286.004 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11102,7 +11136,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee25fb48-fbe3-4326-9a6a-40c964c63d7a")
-		(property "Reference" "R_INΝ_4"
+		(property "Reference" "R_INN_4"
 			(at 94.234 160.274 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11164,7 +11198,7 @@
 		(instances
 			(project "EMG_draft"
 				(path "/bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
-					(reference "R_INΝ_4")
+					(reference "R_INN_4")
 					(unit 1)
 				)
 			)
@@ -11329,6 +11363,84 @@
 			(project "EMG_draft"
 				(path "/bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
 					(reference "DIF_C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 269.24 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f086ee8d-e23e-4488-9f5f-6aac501ad080")
+		(property "Reference" "#PWR014"
+			(at 269.24 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 269.24 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 269.24 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46d55cfe-4012-49dd-b29e-bacbe2dbb26d")
+		)
+		(instances
+			(project "EMG_draft"
+				(path "/bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -11687,7 +11799,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 162.052 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -11847,7 +11959,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 257.302 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -11929,7 +12041,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 296.672 107.95 90)
 			(hide yes)
 			(show_name no)

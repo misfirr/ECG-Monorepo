@@ -742,7 +742,7 @@
           "show": false
         }
       ],
-      "filter_string": "",
+      "filter_string": "R",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
@@ -790,7 +790,7 @@
         "uuid": "bea9d14e-0afd-42a8-9bb2-faaf2a3d6ce1"
       }
     ],
-    "used_designators": "#PWR1-12,L1,C1-7,DIF_C2-4,COM_C2-8,FerriteBead2-3,J1-3,R1-5,R_IN1N1,R_INP_2-5,R_INΝ_2-4,U1-3,C3_3",
+    "used_designators": "#PWR1-14,L1,C1-7,DIF_C2-4,COM_C2-8,FerriteBead2-3,J1-3,R1-5,R_IN1N1,R_INP_2-5,R_INΝ_2-4,U1-3,C3_3",
     "variants": []
   },
   "sheets": [
